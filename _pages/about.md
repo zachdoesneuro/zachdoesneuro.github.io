@@ -31,7 +31,7 @@ latest_posts:
 
 I am an Instructional Assistant Professor in the [Department of Neuroscience](https://neuroscience.ufl.edu/) at the University of Florida.
 
-I currently teach five graduate courses: *Fundamentals of Neuroscience* (GMS 6007), *Functional Human Neuroanatomy I* and *II* (GMS 6705 and GMS 6726), and *Neuroscience Professional Survival Skills* (GMS 6797), which are offered online and asynchronously as part of our online graduate programs, and *Functional Human & Comparative Neuroanatomy for Professionals* (GMS 6701), which is taught in person to College of Medicine PhD and MS students. Course descriptions are on my [teaching](/teaching/) page.
+I currently teach five graduate courses: _Fundamentals of Neuroscience_ (GMS 6007), _Functional Human Neuroanatomy I_ and _II_ (GMS 6705 and GMS 6726), and _Neuroscience Professional Survival Skills_ (GMS 6797), which are offered online and asynchronously as part of our online graduate programs, and _Functional Human & Comparative Neuroanatomy for Professionals_ (GMS 6701), which is taught in person to College of Medicine PhD and MS students. Course descriptions are on my [teaching](/teaching/) page.
 
 I earned my Ph.D. in Neuroscience at the University of Florida in the lab of Dr. Jada Lewis, where I studied tau protein biology and new animal model systems of neurodegenerative disease, including characterization of the axolotl tau protein. My research training spans histology, confocal imaging, protein expression, biochemistry, and molecular biology, and I am broadly interested in innovative animal and cell-based models of neurodegenerative and rare diseases.
 

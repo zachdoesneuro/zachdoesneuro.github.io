@@ -8,8 +8,14 @@
   </div>
   <div class="col-sm-8">
     <div class="title">{{ course.title }}</div>
-    {% if course.people %}<div class="author">{{ course.people }}</div>{% endif %}
-    {% if course.info %}<div class="periodical"><em>{{ course.info }}</em></div>{% endif %}
+    {% if course.people %}
+      <div class="author">{{ course.people }}</div>
+    {% endif %}
+    {% if course.info %}
+      <div class="periodical">
+        <em>{{ course.info }}</em>
+      </div>
+    {% endif %}
     {% if course.description or course.syllabus %}
       <div class="links">
         {% if course.description %}
@@ -24,7 +30,9 @@
     {% endif %}
     {% if course.description %}
       <div class="abstract hidden">
-        {% if course.format %}<p><strong>Format:</strong> {{ course.format }}</p>{% endif %}
+        {% if course.format %}
+          <p><strong>Format:</strong> {{ course.format }}</p>
+        {% endif %}
         {{ course.description | strip | markdownify }}
       </div>
     {% endif %}
