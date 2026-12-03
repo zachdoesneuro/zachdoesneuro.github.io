@@ -17,6 +17,23 @@ $(document).ready(function () {
   });
   $("a").removeClass("waves-effect waves-light");
 
+  // accessibility: toggle buttons (Abstract, Bib, Award, Course Description) work from the keyboard
+  // and tell screen readers whether their panel is open
+  var toggles = "a.abstract, a.award, a.bibtex";
+  $(toggles).on("keydown", function (e) {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      $(this).trigger("click");
+    }
+  });
+  $(toggles).on("click", function () {
+    var entry = $(this).parent().parent();
+    entry.find(toggles).each(function () {
+      var kind = $(this).hasClass("abstract") ? "abstract" : $(this).hasClass("award") ? "award" : "bibtex";
+      $(this).attr("aria-expanded", entry.find("." + kind + ".hidden").hasClass("open") ? "true" : "false");
+    });
+  });
+
   // bootstrap-toc
   if ($("#toc-sidebar").length) {
     // remove related publications years from the TOC

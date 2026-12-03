@@ -1,0 +1,55 @@
+// Site-specific style overrides.
+
+// Badge column on publication and course entries (publications, CV and teaching pages):
+// keep the usual width, but never narrower than 7.5rem so labels like "NB Disease" fit at any
+// window size. The title column next to it gives up the difference.
+@media (min-width: 576px) {
+  .publications ol.bibliography li > .row > .abbr {
+    flex: 0 0 unquote("max(16.666667%, 7.5rem)");
+    max-width: unquote("max(16.666667%, 7.5rem)");
+  }
+
+  .publications ol.bibliography li > .row > .abbr + [class*="col-sm-"] {
+    flex: 1 1 0;
+    max-width: 66.666667%;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Accessibility (WCAG 2.1 AA)
+// ---------------------------------------------------------------------------
+
+// Secondary grey text (e.g. "+ 18 more authors", dates): at least 4.5:1 contrast.
+// Light: #737373 on white = 4.7:1. Dark: #999999 on the page and card backgrounds = 5.4:1 or more.
+// Year headings on the publications, CV and teaching pages: large text, at least 3:1.
+// Light: #8a8a8a on white = 3.5:1. Dark: #76767b on the page and card backgrounds = 3.4:1 or more.
+:root {
+  --global-text-color-light: #737373;
+  --a11y-year-color: #8a8a8a;
+}
+
+html[data-theme="dark"] {
+  --global-text-color-light: #999999;
+  --a11y-year-color: #76767b;
+}
+
+.publications h2.bibliography {
+  color: var(--a11y-year-color);
+}
+
+// Links inside running text and the footer are underlined, so they can be told apart
+// from the surrounding text without relying on colour.
+article p a:not(.btn),
+article li a:not(.btn),
+footer a {
+  text-decoration: underline;
+}
+
+// The citation box behind the "Bib" button wraps long lines instead of scrolling sideways,
+// so keyboard users never need to scroll inside it.
+.publications .bibtex pre,
+.publications .bibtex pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow-x: visible;
+}

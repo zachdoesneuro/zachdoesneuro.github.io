@@ -1,0 +1,110 @@
+# Courses shown on the teaching page (_pages/teaching.md).
+# Each group becomes a heading; each course becomes an entry styled like a publication.
+#
+# Fields for a course:
+#   code         badge on the left (e.g. "GMS 6705")
+#   title        course title
+#   people       optional line under the title (co-instructors, course directors)
+#   info         optional line in italics (institution, terms)
+#   description  optional; shown with the "Course Description" button
+#   format       optional; shown first in the description (e.g. Online asynchronous)
+#   syllabus     optional link; shown as a "Syllabus" button
+#   syllabus_label  optional text for that button (default "Syllabus")
+# A group can also have an optional  note:  shown under its heading.
+#
+# Descriptions are from the UF course catalog (catalog.ufl.edu), except GMS 6797,
+# which is from its Spring 2027 syllabus. GMS 6705 and GMS 6726 use your own description.
+# For a description with several paragraphs, use  description: |  and leave a blank line between them.
+
+- group: Instructional Assistant Professor
+  years: 2026 – present
+  courses:
+    - code: GMS 6007
+      format: Online asynchronous
+      title: Fundamentals of Neuroscience
+      info: Department of Neuroscience, University of Florida
+      description: >
+        Fundamental concepts on development, structure, function, and plasticity of nervous system.
+
+    - code: GMS 6701
+      format: In person
+      title: Functional Human & Comparative Neuroanatomy for Professionals
+      info: Department of Neuroscience, University of Florida
+      description: >
+        This course covers the structure and function of all major systems in the central nervous
+        system of humans, quadrupeds, and rodents (brain and spinal cord). The anatomical studies and
+        brain function will be complemented by clinical cases. At the end of this course, you will
+        have both a working knowledge of human and comparative neuroanatomy, and you will also be able
+        to use this knowledge to explain how disruption of brain structure leads to changes in human
+        behavior and cognition.
+
+    - code: GMS 6705
+      format: Online asynchronous
+      title: Functional Human Neuroanatomy I
+      people: with David Baekey and Nick Musselwhite
+      info: Department of Neuroscience, University of Florida
+      description: |
+        Neuroanatomy is a complex but rewarding field of study. The earliest documented interest in this subject appears in an Egyptian script written in the 17th century BCE that was likely based on observations made a thousand years earlier. During the 3rd century BCE several Greek scientists, philosophers, and physicians made significant contributions to our understanding of brain structure through dissection, a practice that was outlawed for several hundred years until the Renaissance period. The driving force behind studies of the human brain continues to be our desire to explain changes in human behavior and cognition resulting from injury and disease.
+
+        In this course, our studies of the anatomy and function of the human brain will be built upon clinical cases and observations. Each week, we will discuss new cases that will be chosen to highlight the functions of the primary neural systems under study. At the end of this course, you will not only have a working knowledge of human neuroanatomy, but you will also be able to use this knowledge to explain how disruption of brain structure leads to changes in human behavior and cognition.
+      syllabus: https://ufl.simplesyllabus.com/en-US/doc/mlyfqilnc
+      syllabus_label: Syllabus (Spring 2027)
+
+    - code: GMS 6726
+      format: Online asynchronous
+      title: Functional Human Neuroanatomy II
+      info: Department of Neuroscience, University of Florida
+      description: |
+        Neuroanatomy is a complex but rewarding field of study. The earliest documented interest in this subject appears in an Egyptian script written in the 17th century BCE that was likely based on observations made a thousand years earlier. During the 3rd century BCE several Greek scientists, philosophers, and physicians made significant contributions to our understanding of brain structure through dissection, a practice that was outlawed for several hundred years until the Renaissance period. The driving force behind studies of the human brain continues to be our desire to explain changes in human behavior and cognition resulting from injury and disease.
+
+        In this course, our studies of the anatomy and function of the human brain will be built upon clinical cases and observations. Each week, we will discuss new cases that will be chosen to highlight the functions of the primary neural systems under study. At the end of this course, you will not only have a working knowledge of human neuroanatomy, but you will also be able to use this knowledge to explain how disruption of brain structure leads to changes in human behavior and cognition.
+
+    - code: GMS 6797
+      format: Online asynchronous
+      title: Neuroscience Professional Survival Skills
+      people: with David Baekey and Jeremy Flint
+      info: Department of Neuroscience, University of Florida
+      description: >
+        The ability to effectively communicate scientific ideas through written, poster, or oral
+        presentations is critically important in professional settings. Persons who excel in these
+        skills often have a tremendous advantage over their peers in terms of job opportunities and
+        career advancement. This course is designed to provide students with foundational knowledge
+        that will enable them to effectively improve their communication skills.
+      syllabus: https://ufl.simplesyllabus.com/en-US/doc/toc7j0uzv
+      syllabus_label: Syllabus (Spring 2027)
+
+- group: Graduate Teaching Assistant
+  years: 2025 – 2026
+  note: Helped develop the syllabus and study guides, wrote and reviewed exam questions, graded essay assignments, hosted review sessions, and coordinated guest lecturer schedules.
+  courses:
+    - code: GMS 6701
+      format: In person
+      title: Functional Human & Comparative Neuroanatomy for Professionals
+      people: "Course Directors: Drs. Ron Mandel, Sarah N. Burke, and Michelle Bedenbaugh"
+      info: University of Florida
+      description: >
+        This course covers the structure and function of all major systems in the central nervous
+        system of humans, quadrupeds, and rodents (brain and spinal cord). The anatomical studies and
+        brain function will be complemented by clinical cases. At the end of this course, you will
+        have both a working knowledge of human and comparative neuroanatomy, and you will also be able
+        to use this knowledge to explain how disruption of brain structure leads to changes in human
+        behavior and cognition.
+
+    - code: GMS 6750
+      format: In person
+      title: Molecular Pathobiology of Neural Disease
+      people: "Course Director: Dr. Ron Mandel"
+      info: University of Florida
+      description: >
+        Overview of a broad range of neural disorders emphasizing genetically determined conditions.
+
+- group: Undergraduate Teaching Assistant
+  years: 2021 – 2022
+  courses:
+    - code: Concordia
+      title: Biochemistry II
+      info: Concordia College, Moorhead, MN
+
+    - code: Concordia
+      title: "Introductory Biology: Evolution & Diversity"
+      info: Concordia College, Moorhead, MN

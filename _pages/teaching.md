@@ -2,11 +2,22 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Materials for courses you taught. Replace this text with your description.
+description: Courses I teach and have helped teach.
 nav: true
-nav_order: 6
+nav_order: 1
 ---
 
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+<!-- Courses are listed in _data/courses.yml; each entry's layout is in _includes/course.liquid. -->
 
-Organize your courses by years, topics, or universities, however you like!
+<div class="publications">
+{% for group in site.data.courses %}
+  <h2 class="bibliography">{{ group.years }}</h2>
+  <h3>{{ group.group }}</h3>
+  {% if group.note %}<p>{{ group.note }}</p>{% endif %}
+  <ol class="bibliography">
+  {% for course in group.courses %}
+    <li>{% include course.liquid course=course %}</li>
+  {% endfor %}
+  </ol>
+{% endfor %}
+</div>

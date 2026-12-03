@@ -9,84 +9,61 @@
 - title: Education
   type: time_table
   contents:
-    - title: PhD
+    - title: Ph.D., Neuroscience
       institution: University of Florida, United States
       year: 2026
       description:
         - Characterization of the axolotl tau protein
         - Funded on ADRD T32 training grant
-        - Individual NRSA F31 Fellowship submitted April 8, 2025
     - title: B.A. Neuroscience, Biology (Honors), & Religion (Honors), Cum Laude
       institution: Concordia College, Moorhead, Minnesota, United States
       year: 2022
       description:
-        - Triple major: Neuroscience, Biology (honors), & Religion (honors)
-        - Dean's List each semester for the final two years
+        - Cello Performance Scholar, The Concordia Orchestra 2017-2022
 
 - title: Publications
+  type: publications # same list as the publications page, built from _bibliography/papers.bib
+
+- title: Fellowships and Funding
   type: time_table
   contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+    - title: NIH T32 Predoctoral Fellowship, Alzheimer's Disease and Related Dementias (ADRD) Training Program
+      institution: University of Florida
+      year: 2024 - 2026
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
+- title: Experience
   type: time_table
   contents:
-    - title: "al-folio (https://github.com/alshedivat/al-folio)"
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - title: Instructional Assistant Professor
+      institution: Department of Neuroscience, University of Florida, Gainesville, FL
+      year: 2026 - present
 
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
+    - title: Graduate Research and Teaching Assistant
+      institution: University of Florida, Gainesville, FL
+      year: 2025 - 2026
+      description:
+        - Teaching Assistant for GMS 6701 Functional Human & Comparative Neuroanatomy for Professionals (Course Directors Drs. Ron Mandel, Sarah N. Burke, and Michelle Bedenbaugh) and GMS 6750 Molecular Pathobiology of Neural Disease (Course Director Dr. Ron Mandel)
+        - Assisted with syllabus and study guide development, writing and reviewing exam questions, grading essays, hosting review sessions, and coordinating lecturer schedules
 
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
+    - title: Neuroscience Ph.D. Candidate
+      institution: Jada Lewis Lab, University of Florida, Gainesville, FL
+      year: 2022 - 2026
+      description:
+        - Tau protein biology and novel animal model systems of neurodegenerative disease
+        - Histology, confocal imaging, protein expression, biochemistry, and molecular biology
 
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - title: Research Assistant
+      institution: Sanford Research, Sioux Falls, SD
+      year: 2021 - 2022
+      description:
+        - SPUR intern with Drs. Jill Weimer and LJ Pilaz (on-site), then remote research assistant for Dr. Jill Weimer
+
+    - title: Teaching Assistant
+      institution: Concordia College, Moorhead, MN
+      year: 2021 - 2022
+      description:
+        - Biochemistry II and Introductory Biology (Evolution & Diversity)
+
+    - title: Undergraduate Research Assistant
+      institution: Concordia College, Moorhead, MN
+      year: 2019 - 2022

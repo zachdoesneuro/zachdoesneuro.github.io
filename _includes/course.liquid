@@ -1,0 +1,32 @@
+{% comment %}
+  One teaching entry, styled like a publication entry (see _layouts/bib.liquid).
+  The "Course Description" button reuses the publications page's Abstract toggle (assets/js/common.js).
+{% endcomment %}
+<div class="row">
+  <div class="col col-sm-2 abbr">
+    <abbr class="badge rounded w-100">{{ course.code }}</abbr>
+  </div>
+  <div class="col-sm-8">
+    <div class="title">{{ course.title }}</div>
+    {% if course.people %}<div class="author">{{ course.people }}</div>{% endif %}
+    {% if course.info %}<div class="periodical"><em>{{ course.info }}</em></div>{% endif %}
+    {% if course.description or course.syllabus %}
+      <div class="links">
+        {% if course.description %}
+          <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false">Course Description</a>
+        {% endif %}
+        {% if course.syllabus %}
+          <a href="{{ course.syllabus }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">
+            {{- course.syllabus_label | default: 'Syllabus' -}}
+          </a>
+        {% endif %}
+      </div>
+    {% endif %}
+    {% if course.description %}
+      <div class="abstract hidden">
+        {% if course.format %}<p><strong>Format:</strong> {{ course.format }}</p>{% endif %}
+        {{ course.description | strip | markdownify }}
+      </div>
+    {% endif %}
+  </div>
+</div>
