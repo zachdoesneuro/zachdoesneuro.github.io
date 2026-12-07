@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <title>
+      {{ site.first_name }}
+      {{ site.last_name }}
+      , Curriculum Vitae
+    </title>
+    <style>
+      @page {
+        size: Letter;
+        margin: 0.75in 0.8in;
+      }
+      body {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 10.5pt;
+        line-height: 1.35;
+        color: #111;
+        margin: 0;
+      }
+      header {
+        text-align: center;
+        border-bottom: 1px solid #444;
+        padding-bottom: 6pt;
+        margin-bottom: 10pt;
+      }
+      header h1 {
+        font-size: 20pt;
+        font-weight: normal;
+        letter-spacing: 0.04em;
+        margin: 0 0 2pt;
+      }
+      header p {
+        margin: 1pt 0;
+        font-size: 10pt;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      h2 {
+        font-size: 11.5pt;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        border-bottom: 0.5pt solid #999;
+        margin: 14pt 0 6pt;
+        padding-bottom: 2pt;
+        break-after: avoid;
+      }
+      .entry {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        column-gap: 12pt;
+        margin-bottom: 6pt;
+        break-inside: avoid;
+      }
+      .entry .title {
+        font-weight: bold;
+      }
+      .entry .year {
+        text-align: right;
+        white-space: nowrap;
+      }
+      .entry .inst {
+        grid-column: 1 / -1;
+        font-style: italic;
+      }
+      .entry ul,
+      ul.plain {
+        grid-column: 1 / -1;
+        margin: 2pt 0 0;
+        padding-left: 14pt;
+      }
+      .entry li {
+        margin: 1pt 0;
+      }
+      dl {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        column-gap: 12pt;
+        row-gap: 2pt;
+        margin: 0;
+      }
+      dt {
+        font-weight: bold;
+      }
+      dd {
+        margin: 0;
+      }
+      ol.bibliography {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      ol.bibliography li {
+        margin-bottom: 5pt;
+        padding-left: 14pt;
+        text-indent: -14pt;
+        break-inside: avoid;
+      }
+      footer {
+        margin-top: 16pt;
+        font-size: 8.5pt;
+        color: #555;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>
+        {{ site.first_name }}
+        {{ site.last_name }}, Ph.D.
+      </h1>
+      <p>{{ page.cv_subtitle }}</p>
+      <p>
+        {{ site.data.socials.email }} · <a href="{{ site.url }}">{{ site.url | remove: 'https://' }}</a>
+        {% if site.data.socials.orcid_id %}· ORCID {{ site.data.socials.orcid_id }}{% endif %}
+      </p>
+    </header>
+
+    {% for entry in site.data.cv %}
+      {% if entry.title == 'General Information' %}{% continue %}{% endif %}
+      <section>
+        <h2>{{ entry.title }}</h2>
+        {% if entry.type == 'time_table' %}
+          {% for c in entry.contents %}
+            <div class="entry">
+              <span class="title">{{ c.title }}</span>
+              <span class="year">{{ c.year }}</span>
+              {% if c.institution -%}
+                <span class="inst">
+                  {{- c.institution -}}
+                  {%- if c.department %}, {{ c.department }}{% endif -%}
+                </span>
+              {%- endif %}
+              {% if c.description %}
+                <ul>
+                  {% for d in c.description %}
+                    <li>
+                      {% if d.contents %}{{ d.contents }}{% else %}{{ d }}{% endif %}
+                    </li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+            </div>
+          {% endfor %}
+        {% elsif entry.type == 'map' %}
+          <dl>
+            {% for c in entry.contents %}
+              <dt>{{ c.name }}</dt>
+              <dd>{{ c.value }}</dd>
+            {% endfor %}
+          </dl>
+        {% elsif entry.type == 'list' %}
+          <ul class="plain">
+            {% for c in entry.contents %}
+              <li>{{ c }}</li>
+            {% endfor %}
+          </ul>
+        {% elsif entry.type == 'nested_list' %}
+          {% for c in entry.contents %}
+            <div class="entry">
+              <span class="title">{{ c.title }}</span><span></span>
+              {% if c.items %}
+                <ul>
+                  {% for i in c.items %}
+                    <li>{{ i }}</li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+            </div>
+          {% endfor %}
+        {% elsif entry.type == 'list_groups' %}
+          {% for c in entry.contents %}
+            <div class="entry">
+              <span class="title">{{ c.category }}</span><span></span>
+              <ul>
+                {% for i in c.items %}
+                  <li>
+                    {{ i.name -}}
+                    {%- if i.description %}: {{ i.description }}{% endif %}
+                  </li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endfor %}
+        {% elsif entry.type == 'publications' %}
+          {% bibliography --template bib_print --group_by none %}
+        {% else %}
+          {{ entry.contents }}
+        {% endif %}
+      </section>
+    {% endfor %}
+
+    <footer>Generated from {{ site.url | remove: 'https://' }}/cv/ on {{ site.time | date: '%B %-d, %Y' }}</footer>
+  </body>
+</html>
