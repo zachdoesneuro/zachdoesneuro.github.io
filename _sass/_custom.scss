@@ -1,7 +1,7 @@
 // Site-specific style overrides.
 
 // Badge column on publication and course entries (publications, CV and teaching pages):
-// keep the usual width, but never narrower than 7.5rem so labels like "NB Disease" fit at any
+// keep the usual width, but never narrower than 7.5rem so labels like "Neurobiol Dis" fit at any
 // window size. The title column next to it gives up the difference.
 @media (min-width: 576px) {
   .publications ol.bibliography li > .row > .abbr {
@@ -52,4 +52,10 @@ footer a {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   overflow-x: visible;
+}
+
+// Linked publication badges (venues in _data/venues.yml): use the badge's own text colour
+// instead of white, which is only 3.3:1 on the dark-mode badge colour.
+.publications ol.bibliography li .abbr abbr a {
+  color: inherit;
 }
