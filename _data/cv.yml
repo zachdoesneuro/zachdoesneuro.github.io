@@ -11,7 +11,7 @@
   contents:
     - title: Ph.D., Neuroscience
       institution: University of Florida, United States
-      year: 2026
+      year: Aug 2026
       description:
         - Characterization of the axolotl tau protein
         - Funded on ADRD T32 training grant
@@ -31,20 +31,32 @@
       institution: University of Florida
       year: 2024 - 2026
 
-- title: Experience
+- title: Positions
   type: time_table
   contents:
     - title: Instructional Assistant Professor
       institution: Department of Neuroscience, University of Florida, Gainesville, FL
       year: 2026 - present
 
-    - title: Graduate Research and Teaching Assistant
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Graduate Teaching Assistant
       institution: University of Florida, Gainesville, FL
       year: 2025 - 2026
       description:
         - Teaching Assistant for GMS 6701 Functional Human & Comparative Neuroanatomy for Professionals (Course Directors Drs. Ron Mandel, Sarah N. Burke, and Michelle Bedenbaugh) and GMS 6750 Molecular Pathobiology of Neural Disease (Course Director Dr. Ron Mandel)
         - Assisted with syllabus and study guide development, writing and reviewing exam questions, grading essays, hosting review sessions, and coordinating lecturer schedules
 
+    - title: Teaching Assistant
+      institution: Concordia College, Moorhead, MN
+      year: 2021 - 2022
+      description:
+        - Biochemistry II and Introductory Biology (Evolution & Diversity)
+
+- title: Research Experience
+  type: time_table
+  contents:
     - title: Neuroscience Ph.D. Candidate
       institution: Jada Lewis Lab, University of Florida, Gainesville, FL
       year: 2022 - 2026
@@ -57,12 +69,6 @@
       year: 2021 - 2022
       description:
         - SPUR intern with Drs. Jill Weimer and LJ Pilaz (on-site), then remote research assistant for Dr. Jill Weimer
-
-    - title: Teaching Assistant
-      institution: Concordia College, Moorhead, MN
-      year: 2021 - 2022
-      description:
-        - Biochemistry II and Introductory Biology (Evolution & Diversity)
 
     - title: Undergraduate Research Assistant
       institution: Concordia College, Moorhead, MN

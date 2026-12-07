@@ -1,9 +1,8 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Badge links and colours for the publication badges (the abbr field in _bibliography/papers.bib).
+# The key must match the abbr text exactly.
 
-"PhysRev":
-  url: https://journals.aps.org/
+"Neurobiol Dis":
+  url: https://www.sciencedirect.com/journal/neurobiology-of-disease
 
-"Vision":
-  color: "#009f36"
+"Genes":
+  url: https://www.mdpi.com/journal/genes

@@ -13,7 +13,7 @@
 # A group can also have an optional  note:  shown under its heading.
 #
 # Descriptions are from the UF course catalog (catalog.ufl.edu), except GMS 6797,
-# which is from its Spring 2027 syllabus. GMS 6705 and GMS 6726 use your own description.
+# which is from its Spring 2027 syllabus, and GMS 6705, which uses your own description.
 # For a description with several paragraphs, use  description: |  and leave a blank line between them.
 
 - group: Instructional Assistant Professor
@@ -53,11 +53,14 @@
     - code: GMS 6726
       format: Online asynchronous
       title: Functional Human Neuroanatomy II
+      people: with David Baekey and Nick Musselwhite
       info: Department of Neuroscience, University of Florida
-      description: |
-        Neuroanatomy is a complex but rewarding field of study. The earliest documented interest in this subject appears in an Egyptian script written in the 17th century BCE that was likely based on observations made a thousand years earlier. During the 3rd century BCE several Greek scientists, philosophers, and physicians made significant contributions to our understanding of brain structure through dissection, a practice that was outlawed for several hundred years until the Renaissance period. The driving force behind studies of the human brain continues to be our desire to explain changes in human behavior and cognition resulting from injury and disease.
-
-        In this course, our studies of the anatomy and function of the human brain will be built upon clinical cases and observations. Each week, we will discuss new cases that will be chosen to highlight the functions of the primary neural systems under study. At the end of this course, you will not only have a working knowledge of human neuroanatomy, but you will also be able to use this knowledge to explain how disruption of brain structure leads to changes in human behavior and cognition.
+      description: >
+        The primary focus of this course is mastery of human forebrain neuroanatomy and understanding
+        how the various structures in the forebrain are connected to form functional neural systems.
+        At the end of this course, you will not only have a working knowledge of forebrain human
+        neuroanatomy, but you will also be able to use this knowledge to evaluate how disruption of
+        brain structure leads to changes in human behavior and cognition.
 
     - code: GMS 6797
       format: Online asynchronous
