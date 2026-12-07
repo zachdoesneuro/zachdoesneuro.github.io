@@ -51,25 +51,29 @@
       }
       .entry {
         display: grid;
-        grid-template-columns: 1fr auto;
-        column-gap: 12pt;
+        grid-template-columns: 1.15in 1fr;
+        column-gap: 10pt;
         margin-bottom: 6pt;
         break-inside: avoid;
       }
       .entry .title {
+        grid-column: 2;
         font-weight: bold;
       }
       .entry .year {
-        text-align: right;
+        grid-column: 1;
+        grid-row: 1 / span 3;
         white-space: nowrap;
       }
       .entry .inst {
-        grid-column: 1 / -1;
+        grid-column: 2;
         font-style: italic;
+      }
+      .entry ul {
+        grid-column: 2;
       }
       .entry ul,
       ul.plain {
-        grid-column: 1 / -1;
         margin: 2pt 0 0;
         padding-left: 14pt;
       }
@@ -128,8 +132,8 @@
         {% if entry.type == 'time_table' %}
           {% for c in entry.contents %}
             <div class="entry">
-              <span class="title">{{ c.title }}</span>
               <span class="year">{{ c.year }}</span>
+              <span class="title">{{ c.title }}</span>
               {% if c.institution -%}
                 <span class="inst">
                   {{- c.institution -}}
@@ -163,7 +167,7 @@
         {% elsif entry.type == 'nested_list' %}
           {% for c in entry.contents %}
             <div class="entry">
-              <span class="title">{{ c.title }}</span><span></span>
+              <span class="year"></span><span class="title">{{ c.title }}</span>
               {% if c.items %}
                 <ul>
                   {% for i in c.items %}
@@ -176,7 +180,7 @@
         {% elsif entry.type == 'list_groups' %}
           {% for c in entry.contents %}
             <div class="entry">
-              <span class="title">{{ c.category }}</span><span></span>
+              <span class="year"></span><span class="title">{{ c.category }}</span>
               <ul>
                 {% for i in c.items %}
                   <li>
