@@ -9,11 +9,11 @@ last_name: Strickland
 contact_note: >
   Reach out via Email or LinkedIn to connect with me!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Zachary Strickland, Ph.D., Instructional Assistant Professor of Neuroscience at the University of Florida. Graduate neuroanatomy and neuroscience teaching.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: academic-website, portfolio-website, neuroscience, diseases, neurodegeneration, research, academic, uflorida # add your own keywords or leave empty
+keywords: Zachary Strickland, neuroscience, neuroanatomy, graduate teaching, online education, University of Florida, tau, neurodegeneration # used in the keywords meta tag
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
