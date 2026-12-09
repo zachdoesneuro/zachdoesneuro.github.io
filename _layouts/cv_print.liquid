@@ -63,7 +63,6 @@
       .entry .year {
         grid-column: 1;
         grid-row: 1 / span 3;
-        white-space: nowrap;
       }
       .entry .inst {
         grid-column: 2;
@@ -77,7 +76,11 @@
         margin: 2pt 0 0;
         padding-left: 14pt;
       }
+      .entry.long {
+        break-inside: auto;
+      }
       .entry li {
+        break-inside: avoid;
         margin: 1pt 0;
       }
       dl {
@@ -144,7 +147,16 @@
                 <ul>
                   {% for d in c.description %}
                     <li>
-                      {% if d.contents %}{{ d.contents }}{% else %}{{ d }}{% endif %}
+                      {% if d.contents %}
+                        {{ d.title }}
+                        <ul>
+                          {% for sub in d.contents %}
+                            <li>{{ sub }}</li>
+                          {% endfor %}
+                        </ul>
+                      {% else %}
+                        {{ d }}
+                      {% endif %}
                     </li>
                   {% endfor %}
                 </ul>
@@ -166,7 +178,7 @@
           </ul>
         {% elsif entry.type == 'nested_list' %}
           {% for c in entry.contents %}
-            <div class="entry">
+            <div class="entry long">
               <span class="year"></span><span class="title">{{ c.title }}</span>
               {% if c.items %}
                 <ul>
@@ -179,7 +191,7 @@
           {% endfor %}
         {% elsif entry.type == 'list_groups' %}
           {% for c in entry.contents %}
-            <div class="entry">
+            <div class="entry long">
               <span class="year"></span><span class="title">{{ c.category }}</span>
               <ul>
                 {% for i in c.items %}

@@ -1,3 +1,8 @@
 ---
 ---
-{{ reference | replace: 'Strickland, Z.', '<b>Strickland, Z.</b>' }}
+{{
+  reference
+  | replace: 'Strickland*, Z.', '<b>Strickland, Z.*</b>'
+  | replace: 'James*, L. M.', 'James, L. M.*'
+  | replace: 'Strickland, Z.', '<b>Strickland, Z.</b>'
+}}

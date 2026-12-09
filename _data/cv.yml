@@ -13,16 +13,25 @@
       institution: University of Florida, United States
       year: Aug 2026
       description:
+        - Biomedical Sciences, Neuroscience Concentration
+        - Laboratory of Dr. Jada Lewis
         - Characterization of the axolotl tau protein
         - Funded on ADRD T32 training grant
     - title: B.A. Neuroscience, Biology (Honors), & Religion (Honors), Cum Laude
       institution: Concordia College, Moorhead, Minnesota, United States
       year: 2022
       description:
+        - Chemistry minor
+        - "Religion honors thesis: <em>(Un)Holy Grounds? Constructing a Relational Theology of Care in the Christian use of Coffee</em>"
         - Cello Performance Scholar, The Concordia Orchestra 2017-2022
 
 - title: Publications
   type: publications # same list as the publications page, built from _bibliography/papers.bib
+
+- title: Manuscripts in Preparation
+  type: list
+  contents:
+    - "Strath, L. J.*, <strong>Strickland, Z.*</strong>, Vivanco-Estela, A., Caudle, R., Lewis, J., & Cruz-Almeida, Y. Sex differences in pain-like behavior in the rTg4510 mouse model of tauopathy. <em>In preparation.</em> *Co-first authors."
 
 - title: Fellowships and Funding
   type: time_table
@@ -30,6 +39,12 @@
     - title: NIH T32 Predoctoral Fellowship, Alzheimer's Disease and Related Dementias (ADRD) Training Program
       institution: University of Florida
       year: 2024 - 2026
+      description:
+        - Clinical and Translational Predoctoral Training in Alzheimer's Disease and Related Dementias (PI Lewis, T32-AG061892)
+
+    - title: Concordia Undergraduate Research Stipend ($2,000)
+      institution: Concordia College, Moorhead, MN
+      year: 2021
 
 - title: Positions
   type: time_table
@@ -54,12 +69,56 @@
       description:
         - Teaching Assistant for GMS 6701 Functional Human & Comparative Neuroanatomy for Professionals (Course Directors Drs. Ron Mandel, Sarah N. Burke, and Michelle Bedenbaugh) and GMS 6750 Molecular Pathobiology of Neural Disease (Course Director Dr. Ron Mandel)
         - Assisted with syllabus and study guide development, writing and reviewing exam questions, grading essays, hosting review sessions, and coordinating lecturer schedules
+        - title: GMS 6701 Functional Human & Comparative Neuroanatomy for Professionals (Fall 2025)
+          contents:
+            - "Lecture: Anatomy & Physiology of the Auditory System"
+            - Graded the "Using AI in Neuroanatomy" extra-credit assignment
+            - Facilitated content review sessions and office hours
+            - Implemented student-tailored metacognitive learning strategies to support success and retention in the graduate program
+        - title: GMS 5924 Navigating the Neuroscience PhD Program (Fall 2025)
+          contents:
+            - "Lecture: Understanding the Qualifying Exam"
+            - Facilitated small-group discussion sections helping 11 first-year Ph.D. students adjust to the program, life in Gainesville, and available resources
+        - title: GMS 6750 Molecular Pathobiology of Neural Disease (Summer 2025)
+          contents:
+            - Graded final essay assignments in collaboration with the course director
 
     - title: Teaching Assistant
       institution: Concordia College, Moorhead, MN
       year: 2021 - 2022
       description:
         - Biochemistry II and Introductory Biology (Evolution & Diversity)
+
+    - title: Biochemistry I & II (373-374) Lab Assistant
+      institution: Concordia College, Moorhead, MN
+      year: 2021 - 2022
+      description:
+        - Graded lab quizzes and assignments and facilitated lab sessions with the course director
+        - Peer mentor and tutor through Q&A and study sessions
+        - Prepared stock reagents and set up lab equipment before class
+
+    - title: Biology Department Assistant & Tutor
+      institution: Concordia College, Moorhead, MN
+      year: 2018 - 2022
+      description:
+        - Active 2018 - 2019 and 2021 - 2022
+        - Graded laboratory exams and assignments for General College Biology (101), Introduction to Evolution & Diversity (122), and Genetics & Molecular Biology (222)
+        - One-on-one tutor for a student retaking General College Biology, who passed and completed the general science requirement
+        - Led small-group tutoring and review sessions before exams
+
+- title: Mentoring
+  type: time_table
+  contents:
+    - title: Research Mentor
+      institution: Jada Lewis Lab, University of Florida
+      year: 2022 - 2026
+      description:
+        - Trained and mentored 1 Ph.D. student, 2 M.S. students, and 2 undergraduates
+
+    - title: Pre-Grad Mentor, Project SHORT
+      year: 2022 - 2024
+      description:
+        - Coached Ph.D. and M.D. applicants through the application cycle
 
 - title: Research Experience
   type: time_table
@@ -69,6 +128,8 @@
       year: 2022 - 2026
       description:
         - Tau protein biology and novel animal model systems of neurodegenerative disease
+        - Characterized axolotl homologs of proteins implicated in human proteinopathies using sequence homology, immunohistochemistry, fluorescence microscopy, western blotting, and protein biochemistry
+        - Characterized novel mouse models of tauopathy and contributed to animal colony management
         - Histology, confocal imaging, protein expression, biochemistry, and molecular biology
 
     - title: Research Assistant
@@ -76,7 +137,183 @@
       year: 2021 - 2022
       description:
         - SPUR intern with Drs. Jill Weimer and LJ Pilaz (on-site), then remote research assistant for Dr. Jill Weimer
+        - title: "Summer Program for Undergraduate Research (2021): Exploring WDR45 Characteristics & Contribution to BPAN Pathology"
+          contents:
+            - Nationally competitive, NIH R25-funded research internship
+            - Assisted in synthesis of plasmid constructs for <em>in utero</em> electroporation surgeries in mice
+            - Evaluated protein co-localization and expression using immunohistochemistry, immunofluorescence, and western blots
+            - Second author on a poster at Society for Neuroscience 2021
+        - title: Research Specialist, Pediatrics & Rare Disease Group (2021 - 2022)
+          contents:
+            - Analyzed immunohistochemical data using ImageJ, Photoshop, and GraphPad Prism
+            - Ran thresholding analysis to quantify gliosis in specific brain regions
+            - Contributed to writing projects and figure creation
 
     - title: Undergraduate Research Assistant
       institution: Concordia College, Moorhead, MN
       year: 2019 - 2022
+      description:
+        - title: Comparison of Multiple Sclerosis Models in <em>Danio rerio</em>
+          contents:
+            - Compared published multiple sclerosis models for use in the Strand Lab to study how environmental enrichment affects behavior, protein expression, and RNA expression
+            - Evaluated models on prior uses, fit to the research question, cost, time, and maintenance needs
+        - title: Behavioral and Transcriptional Effects of Social vs. Isolated Rearing in the Zebrafish VPA Model of ASD
+          contents:
+            - Explored how environmental enrichment modulates behavioral symptoms of ASD in zebrafish
+            - Characterized protein expression using western blots
+
+    - title: Team Founder and Lead, Mayo Clinic IMPACT Competition
+      institution: Mayo Clinic Health System & University of Wisconsin - Eau Claire
+      year: 2020
+      description:
+        - Founded and led a three-person interdisciplinary team in this national literature research competition
+        - Developed and wrote up a novel hypothesis on how chronic binge drinking dysregulates the neuroimmune cytokines IL-1β, IL-10, and TNFα via Toll-like receptor signaling, contributing to Alcohol Use Disorder
+
+- title: Presentations
+  type: nested_list
+  contents:
+    - title: Invited Lectures
+      items:
+        - <strong>Strickland, Z.</strong> (2025). Veterinary Medicine Physiological Sciences Summer Lecture Series, University of Florida, Gainesville, FL. Invited lecture.
+        - <strong>Strickland, Z.</strong> (2025). Chemistry Department Front Row Science Lecture Series, Concordia College, Moorhead, MN. Invited lecture.
+        - <strong>Strickland, Z.</strong> (March 2023). My Journey into the Ph.D. Neuroscience Alumni Chats Seminar Series, Concordia College (virtual). Invited oral presentation.
+    - title: International
+      items:
+        - <strong>Strickland, Z.</strong>, Smith, E. D., Giasson, B., & Lewis, J. (July 2026). Towards Regenerative Models of Tauopathy&#58; Characterizing the Axolotl Tau Protein. Alzheimer's Association International Conference (AAIC) 2026, London, UK. Poster.
+        - <strong>Strickland, Z.</strong>, Guimaraes, T., Fitzgerald, L., Kelly, O., Ghanbarian, E., Bhalla, K., & Vacaresse, N. (Nov. 2025). Interplay Between Shingles Vaccine & Microglia in the Protection Against Dementia. BrightFocus Foundation Alzheimer's Fast Track 2025, San Diego, CA. Mock grant proposal presentation; 2nd place team.
+        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (July 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. Alzheimer's Association International Conference 2025, Toronto, Canada. Virtual poster.
+        - Hotop, A., Patel, S., Hamm, M., McNaught Jr., K., Gazarov, E., Shubin, J., <strong>Strickland, Z.</strong>, Howard, J., Fromholt, S., Xu, G., Borchelt, D., & Lewis, J. (July 2025). Biochemical Characterization of a Novel Mouse Model of Tauopathy. Alzheimer's Association International Conference 2025, Toronto, Canada. Virtual poster.
+        - Strath, L., Vivanco-Estela, A., Yang, J., Cheng, Z., <strong>Strickland, Z.</strong>, Caudle, R., Lewis, J., & Cruz-Almeida, Y. (July 2025). Mitochondrial and Autophagy-Related Proteins are Downregulated in the Brains of the rTg4510 Mouse Model of Tauopathy and Associated with Pain-like Behavior in a Sex-Dependent Manner. Alzheimer's Association International Conference 2025, Toronto, Canada. Poster.
+        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (July 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. International Research Conference on Neurodegenerative Diseases 2025, Gainesville, FL. Trainee short talk.
+        - Hotop, A., Patel, S., Hamm, M., McNaught Jr., K., Gazarov, E., Shubin, J., <strong>Strickland, Z.</strong>, Howard, J., Fromholt, S., Xu, G., Borchelt, D., & Lewis, J. (July 2025). Biochemical Characterization of a Novel Mouse Model of Tauopathy. International Research Conference on Neurodegenerative Diseases 2025, Gainesville, FL. Poster.
+    - title: Regional
+      items:
+        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (Feb. 2026). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. North Central Florida Society for Neuroscience Conference, Gainesville, FL. Poster; awarded Top Graduate Student Poster.
+        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Oct. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. Southeastern Neurodegenerative Disease Conference (SENDCon), Atlanta, GA. Poster.
+        - <strong>Strickland, Z.</strong>, DeSilva Feelixge, H. S., & Strand, K. (Oct. 2021). Comparison of Multiple Sclerosis Models in <em>Danio rerio</em>. Midbrains-mGluRs Midwest/Great Lakes Undergraduate Symposium in Neuroscience 2021. Virtual poster.
+        - David, K., Eisenschenk, C., Hilfers, E., Kopka, P., Mach, R., Nguyen, A., Noah, K., <strong>Strickland, Z.</strong>, Tade, Y., DeSilva Feelixge, H. S., & Strand, K. (2020). Exploring Behavioral and Transcriptional Effects of Social vs. Isolated Rearing in the Zebrafish VPA Model of ASD. Midbrains Midwest Regional Neuroscience Conference 2020. Virtual presentation.
+        - <strong>Strickland, Z.</strong>, David, K. R., & Jacobson, I. E. (2020). Mayo Clinic Innovative Minds Partnering to Advance Curative Therapies (IMPACT). Mayo Clinic IMPACT 2020 Symposium, Eau Claire, WI. Poster.
+    - title: Local
+      items:
+        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (Feb. 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. UF College of Medicine Celebration of Research, Gainesville, FL. Poster.
+        - <strong>Strickland, Z.</strong>, & Lewis, J. (May 2023). Characterizing Endogenous Expression of Alzheimer's Disease-Related Proteins in the Axolotl. UF Center for Translational Research in Neurodegenerative Diseases Data Seminar, Gainesville, FL. Oral presentation.
+        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Feb. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. UF College of Medicine Celebration of Research, Gainesville, FL. Poster.
+        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Feb. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. North Central Florida Society for Neuroscience Annual Research Conference, Gainesville, FL. Poster.
+        - <strong>Strickland, Z.</strong>, & Lewis, J. (Oct. 2022). Characterizing Endogenous Expression of Alzheimer's Disease-Related Proteins in the Axolotl. Neuroscience First-Year Lab Rotation Series, Gainesville, FL. Oral presentation.
+        - <strong>Strickland, Z.</strong>, Meyerink, B. L., Brudvig, J. J., Weimer, J. M., & Pilaz, L. J. (Aug. 2021). WDR45 Function and Contribution to BPAN. Sanford Program for Undergraduate Research Symposium, Sioux Falls, SD. Poster.
+        - <strong>Strickland, Z.</strong> (June 2021). Exploring WDR45 Protein-Protein Interactions as a Window into BPAN Etiology. Summer Program for Undergraduate Research Student Project Proposal, Sanford Research, Sioux Falls, SD. Virtual presentation.
+        - <strong>Strickland, Z.</strong>, DeSilva Feelixge, H. S., & Strand, K. (Apr. 2021). Comparison of Multiple Sclerosis Models in <em>Danio rerio</em>. Concordia College Celebration of Student Scholarship, Moorhead, MN. Poster.
+
+- title: Honors and Awards
+  type: time_table
+  contents:
+    - title: Top Graduate Student Poster, North Central Florida Society for Neuroscience
+      year: 2026
+      description:
+        - $200 travel grant for AAIC 2026
+    - title: Travel Grant, UF College of Medicine Office of Graduate Education
+      year: 2026
+      description:
+        - $300 for AAIC 2026
+    - title: Honorable Mention, Luttge Graduate Student of the Year Competition
+      institution: Department of Neuroscience, University of Florida
+      year: 2026
+    - title: 2nd Place Team, Alzheimer's Fast Track Grant Competition
+      institution: BrightFocus Foundation
+      year: 2025
+    - title: Professional Development Travel Award, UF Graduate Student Council
+      year: 2025
+      description:
+        - $400 travel grant
+    - title: Finalist, Harry Nick Award for Research Excellence
+      institution: Department of Neuroscience, University of Florida
+      year: 2024
+    - title: Evelyn F. and William L. McKnight Brain Institute Travel Grant
+      institution: University of Florida
+      year: 2023
+      description:
+        - $600 for the Southeastern Neurodegenerative Diseases Conference
+    - title: Departmental Honors, B.A. in Religion and B.A. in Biology
+      institution: Concordia College
+      year: 2022
+    - title: Dean's List
+      institution: Concordia College
+      year: 2020 - 2022
+    - title: Undergraduate Music Performance Scholarship, Cello ($16,000)
+      institution: Concordia College
+      year: 2017 - 2021
+    - title: Concordia Excellence Scholarship
+      institution: Concordia College
+      year: 2017 - 2021
+
+- title: Service and Leadership
+  type: time_table
+  contents:
+    - title: Student Representative, NINDS B2RAIN T32 Steering Committee
+      institution: College of Medicine, University of Florida
+      year: 2025 - 2026
+    - title: Neuroscience Recruitment Ambassador
+      institution: University of Florida
+      year: 2023 - 2026
+      description:
+        - Designed and facilitated a Q&A panel of current graduate students for interviewees on life in Gainesville and the UF neuroscience trainee experience
+        - Evaluated applicants for admission with the faculty admissions committee
+    - title: Career Development Chair, Medical Graduate Student Organization
+      institution: University of Florida
+      year: 2023 - 2024
+      description:
+        - Managed a $12,000 budget and organized 8 career development workshops with guest speakers for Ph.D. students
+    - title: Member, Neuroscience Graduate Student Involvement Committee
+      institution: University of Florida
+      year: 2023 - 2025
+    - title: Vaccine Ambassador
+      institution: Interfaith Youth Core
+      year: 2021
+      description:
+        - Combined research-based science communication with faith-based approaches to address COVID-19 vaccine concerns among hesitant individuals from rural backgrounds
+    - title: Vice President & Treasurer, Concordia Neuroscience Society
+      institution: Concordia College
+      year: 2020 - 2022
+    - title: Member, Sigma Zeta National Conference Planning Committee
+      year: 2020
+
+- title: Professional Memberships
+  type: time_table
+  contents:
+    - title: Society for Neuroscience
+      year: 2025 - 2026
+    - title: Alzheimer's Association International Society to Advance Alzheimer's Research and Treatment (ISTAART)
+      year: 2023 - present
+      description:
+        - Professional Interest Areas&#58; Biofluid Based Biomarkers; Immunity & Neurodegeneration; Reserve, Resilience, & Protective Factors
+    - title: Neu Rho Psi Neuroscience Honor Society
+      year: 2020 - present
+    - title: Sigma Zeta National Science and Mathematics Honor Society
+      year: 2020 - present
+    - title: Beta Beta Beta Biological Honor Society
+      year: 2020 - present
+
+- title: Skills and Techniques
+  type: list
+  contents:
+    - Immunohistochemistry & histology
+    - Confocal, brightfield, and fluorescence microscopy
+    - Western blotting
+    - PCR genotyping
+    - Molecular cloning & plasmid design
+    - Protein expression, purification, & characterization
+    - Cell culture (HEK293T cells) & aseptic technique
+    - Scientific publication & grant writing
+    - Statistical analysis in R & GraphPad Prism
+    - Scientific image analysis and preparation (Adobe Suite & ImageJ)
+    - Mouse colony maintenance, breeding, handling, & tissue collection
+
+- title: Additional Experience
+  type: time_table
+  contents:
+    - title: COVID-19 Case Investigator / Contact Tracer
+      institution: Clay County Department of Public Health, Minnesota
+      year: 2021 - 2022
+    - title: Building Manager & Resident Assistant
+      institution: Residence Life, Concordia College
+      year: 2019 - 2021
