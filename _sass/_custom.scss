@@ -59,3 +59,76 @@ footer a {
 .publications ol.bibliography li .abbr abbr a {
   color: inherit;
 }
+
+// ---------------------------------------------------------------------------
+// Reading page (_layouts/reading.liquid) and book pages (_layouts/book-review.liquid)
+// ---------------------------------------------------------------------------
+
+.reading-now {
+  background-color: var(--global-card-bg-color);
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.5rem;
+  padding: 1.25rem 1.5rem 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.reading-now-heading {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.reading-now-book {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.reading-cover {
+  width: 64px;
+  flex: 0 0 64px;
+  border-radius: 0.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.reading-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.reading-author,
+.reading-date {
+  margin-bottom: 0.25rem;
+}
+
+.reading-date {
+  color: var(--global-text-color-light);
+  font-size: 0.875rem;
+}
+
+.reading-section-heading {
+  font-size: 1.75rem;
+}
+
+.reading-year {
+  color: var(--a11y-year-color);
+  font-size: 1.5rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+}
+
+.reading-list li {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+
+.reading-list li p:not(.post-meta) {
+  margin-bottom: 0.25rem;
+}
+
+.book-notes-cover {
+  float: right;
+  width: 160px;
+  margin: 0 0 1rem 1.5rem;
+  border-radius: 0.25rem;
+}
