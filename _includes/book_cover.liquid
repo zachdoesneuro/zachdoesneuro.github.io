@@ -1,0 +1,18 @@
+{% comment %}
+  Book cover for the reading page and book pages.
+  Uses `cover` (an image path in this repo) if set, otherwise looks the cover up on Open Library by `isbn`.
+  The image is hidden if Open Library has no cover for that ISBN.
+  The book title is always shown next to the cover, so the image is decorative (empty alt).
+{% endcomment %}
+{% if include.book.cover %}
+  <img class="{{ include.class }}" src="{{ include.book.cover | relative_url }}" alt="" loading="lazy">
+{% elsif include.book.isbn %}
+  {% assign isbn = include.book.isbn | append: '' | remove: '-' | remove: ' ' %}
+  <img
+    class="{{ include.class }}"
+    src="https://covers.openlibrary.org/b/isbn/{{ isbn }}-M.jpg?default=false"
+    alt=""
+    loading="lazy"
+    onerror="this.style.display='none'"
+  >
+{% endif %}

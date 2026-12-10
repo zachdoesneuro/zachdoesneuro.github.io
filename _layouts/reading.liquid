@@ -1,0 +1,76 @@
+---
+layout: page
+---
+{% comment %}
+  Reading page. Each book is a file in _books/ (see _books/_template.md for the fields).
+  - status: reading  -> shown in the "Currently reading" box at the top
+  - status: finished -> listed below, newest first, grouped by the year in `finished`
+  A book file with text below its front matter gets its own page, linked from its title.
+{% endcomment %}
+{% assign reading = site.books | where: 'status', 'reading' | sort: 'started' | reverse %}
+{% assign finished = site.books | where: 'status', 'finished' | sort: 'finished' | reverse %}
+
+{{ content }}
+
+{% if reading.size > 0 %}
+  <section class="reading-now" aria-labelledby="reading-now-heading">
+    <h2 id="reading-now-heading" class="reading-now-heading">Currently reading</h2>
+    <div class="row">
+      {% for book in reading %}
+        {% assign notes = book.content | strip_html | strip %}
+        <div class="col-md-4 reading-now-book">
+          {% include book_cover.liquid book=book class="reading-cover" %}
+          <div>
+            <h3 class="reading-title">
+              {% if notes != '' %}
+                <a href="{{ book.url | relative_url }}">{{ book.title }}</a>
+              {% else %}
+                {{ book.title }}
+              {% endif %}
+            </h3>
+            {% if book.author %}
+              <p class="reading-author">{{ book.author }}</p>
+            {% endif %}
+            {% if book.started %}
+              <p class="reading-date">Started {{ book.started | date: '%B %Y' }}</p>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}
+
+<h2 class="reading-section-heading">Finished</h2>
+{% if finished.size > 0 %}
+  {% assign year = '' %}
+  {% for book in finished %}
+    {% assign book_year = book.finished | date: '%Y' %}
+    {% if book_year != year %}
+      {% unless forloop.first %}</ul>{% endunless %}
+      <h3 class="reading-year" id="y{{ book_year }}">{{ book_year }}</h3>
+      <ul class="post-list reading-list">
+        {% assign year = book_year %}
+    {% endif %}
+    {% assign notes = book.content | strip_html | strip %}
+    <li>
+      <h4 class="reading-title">
+        {% if notes != '' %}
+          <a class="post-title" href="{{ book.url | relative_url }}">{{ book.title }}</a>
+        {% else %}
+          {{ book.title }}
+        {% endif %}
+      </h4>
+      {% if book.description %}
+        <p>{{ book.description }}</p>
+      {% endif %}
+      <p class="post-meta">
+        {% if book.author %}{{ book.author }} &nbsp;&middot;&nbsp;{% endif %}
+        Finished {{ book.finished | date: '%B %-d, %Y' }}
+      </p>
+    </li>
+    {% if forloop.last %}</ul>{% endif %}
+  {% endfor %}
+{% else %}
+  <p class="reading-empty">No finished books listed yet.</p>
+{% endif %}
