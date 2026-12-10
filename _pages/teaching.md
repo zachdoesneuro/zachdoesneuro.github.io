@@ -8,7 +8,7 @@ nav_order: 1
 
 <!-- Courses are listed in _data/courses.yml; each entry's layout is in _includes/course.liquid. -->
 
-## Teaching philosophy
+## teaching philosophy
 
 <!-- Click-to-read panel: a native <details> element, styled in _sass/_custom.scss (.teaching-philosophy). -->
 <details class="teaching-philosophy" markdown="1">
