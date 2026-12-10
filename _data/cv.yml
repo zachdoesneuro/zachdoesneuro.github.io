@@ -9,11 +9,10 @@
 - title: Education
   type: time_table
   contents:
-    - title: Ph.D., Neuroscience
+    - title: Ph.D., Biomedical Sciences (Neuroscience Concentration)
       institution: University of Florida, United States
       year: Aug 2026
       description:
-        - Biomedical Sciences, Neuroscience Concentration
         - Laboratory of Dr. Jada Lewis
         - Characterization of the axolotl tau protein
         - Funded on ADRD T32 training grant
@@ -23,7 +22,7 @@
       description:
         - Chemistry minor
         - "Religion honors thesis: <em>(Un)Holy Grounds? Constructing a Relational Theology of Care in the Christian use of Coffee</em>"
-        - Cello Performance Scholar, The Concordia Orchestra 2017-2022
+        - Cello Performance Scholar, The Concordia Orchestra 2017-2021
 
 - title: Publications
   type: publications # same list as the publications page, built from _bibliography/papers.bib
@@ -53,7 +52,7 @@
       institution: Department of Neuroscience, University of Florida, Gainesville, FL
       year: 2026 - present
 
-- title: Teaching Experience
+- title: Teaching and Mentorship
   type: time_table
   contents:
     - title: Instructional Assistant Professor
@@ -83,6 +82,17 @@
           contents:
             - Graded final essay assignments in collaboration with the course director
 
+    - title: Research Mentor
+      institution: Jada Lewis Lab, University of Florida
+      year: 2022 - 2026
+      description:
+        - Trained and mentored 1 Ph.D. student, 2 M.S. students, and 2 undergraduates
+
+    - title: Pre-Grad Mentor, Project SHORT
+      year: 2022 - 2024
+      description:
+        - Coached Ph.D. and M.D. applicants through the application cycle
+
     - title: Teaching Assistant
       institution: Concordia College, Moorhead, MN
       year: 2021 - 2022
@@ -106,24 +116,10 @@
         - One-on-one tutor for a student retaking General College Biology, who passed and completed the general science requirement
         - Led small-group tutoring and review sessions before exams
 
-- title: Mentoring
-  type: time_table
-  contents:
-    - title: Research Mentor
-      institution: Jada Lewis Lab, University of Florida
-      year: 2022 - 2026
-      description:
-        - Trained and mentored 1 Ph.D. student, 2 M.S. students, and 2 undergraduates
-
-    - title: Pre-Grad Mentor, Project SHORT
-      year: 2022 - 2024
-      description:
-        - Coached Ph.D. and M.D. applicants through the application cycle
-
 - title: Research Experience
   type: time_table
   contents:
-    - title: Neuroscience Ph.D. Candidate
+    - title: Ph.D. Candidate, Biomedical Sciences (Neuroscience Concentration)
       institution: Jada Lewis Lab, University of Florida, Gainesville, FL
       year: 2022 - 2026
       description:
@@ -132,18 +128,18 @@
         - Characterized novel mouse models of tauopathy and contributed to animal colony management
         - Histology, confocal imaging, protein expression, biochemistry, and molecular biology
 
-    - title: Research Assistant
-      institution: Sanford Research, Sioux Falls, SD
+    - title: Research Specialist
+      institution: Sanford Research, Pediatrics & Rare Disease Group, Sioux Falls, SD
       year: 2021 - 2022
       description:
-        - SPUR intern with Drs. Jill Weimer and LJ Pilaz (on-site), then remote research assistant for Dr. Jill Weimer
+        - SPUR intern with Drs. Jill Weimer and LJ Pilaz (on-site), then remote research specialist for Dr. Jill Weimer
         - title: "Summer Program for Undergraduate Research (2021): Exploring WDR45 Characteristics & Contribution to BPAN Pathology"
           contents:
             - Nationally competitive, NIH R25-funded research internship
             - Assisted in synthesis of plasmid constructs for <em>in utero</em> electroporation surgeries in mice
             - Evaluated protein co-localization and expression using immunohistochemistry, immunofluorescence, and western blots
             - Second author on a poster at Society for Neuroscience 2021
-        - title: Research Specialist, Pediatrics & Rare Disease Group (2021 - 2022)
+        - title: Research Specialist, Laboratory of Dr. Jill Weimer (2021 - 2022)
           contents:
             - Analyzed immunohistochemical data using ImageJ, Photoshop, and GraphPad Prism
             - Ran thresholding analysis to quantify gliosis in specific brain regions
@@ -151,7 +147,7 @@
 
     - title: Undergraduate Research Assistant
       institution: Concordia College, Moorhead, MN
-      year: 2019 - 2022
+      year: 2020 - 2022
       description:
         - title: Comparison of Multiple Sclerosis Models in <em>Danio rerio</em>
           contents:
@@ -168,41 +164,6 @@
       description:
         - Founded and led a three-person interdisciplinary team in this national literature research competition
         - Developed and wrote up a novel hypothesis on how chronic binge drinking dysregulates the neuroimmune cytokines IL-1β, IL-10, and TNFα via Toll-like receptor signaling, contributing to Alcohol Use Disorder
-
-- title: Presentations
-  type: nested_list
-  contents:
-    - title: Invited Lectures
-      items:
-        - <strong>Strickland, Z.</strong> (2025). Veterinary Medicine Physiological Sciences Summer Lecture Series, University of Florida, Gainesville, FL. Invited lecture.
-        - <strong>Strickland, Z.</strong> (2025). Chemistry Department Front Row Science Lecture Series, Concordia College, Moorhead, MN. Invited lecture.
-        - <strong>Strickland, Z.</strong> (March 2023). My Journey into the Ph.D. Neuroscience Alumni Chats Seminar Series, Concordia College (virtual). Invited oral presentation.
-    - title: International
-      items:
-        - <strong>Strickland, Z.</strong>, Smith, E. D., Giasson, B., & Lewis, J. (July 2026). Towards Regenerative Models of Tauopathy&#58; Characterizing the Axolotl Tau Protein. Alzheimer's Association International Conference (AAIC) 2026, London, UK. Poster.
-        - <strong>Strickland, Z.</strong>, Guimaraes, T., Fitzgerald, L., Kelly, O., Ghanbarian, E., Bhalla, K., & Vacaresse, N. (Nov. 2025). Interplay Between Shingles Vaccine & Microglia in the Protection Against Dementia. BrightFocus Foundation Alzheimer's Fast Track 2025, San Diego, CA. Mock grant proposal presentation; 2nd place team.
-        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (July 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. Alzheimer's Association International Conference 2025, Toronto, Canada. Virtual poster.
-        - Hotop, A., Patel, S., Hamm, M., McNaught Jr., K., Gazarov, E., Shubin, J., <strong>Strickland, Z.</strong>, Howard, J., Fromholt, S., Xu, G., Borchelt, D., & Lewis, J. (July 2025). Biochemical Characterization of a Novel Mouse Model of Tauopathy. Alzheimer's Association International Conference 2025, Toronto, Canada. Virtual poster.
-        - Strath, L., Vivanco-Estela, A., Yang, J., Cheng, Z., <strong>Strickland, Z.</strong>, Caudle, R., Lewis, J., & Cruz-Almeida, Y. (July 2025). Mitochondrial and Autophagy-Related Proteins are Downregulated in the Brains of the rTg4510 Mouse Model of Tauopathy and Associated with Pain-like Behavior in a Sex-Dependent Manner. Alzheimer's Association International Conference 2025, Toronto, Canada. Poster.
-        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (July 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. International Research Conference on Neurodegenerative Diseases 2025, Gainesville, FL. Trainee short talk.
-        - Hotop, A., Patel, S., Hamm, M., McNaught Jr., K., Gazarov, E., Shubin, J., <strong>Strickland, Z.</strong>, Howard, J., Fromholt, S., Xu, G., Borchelt, D., & Lewis, J. (July 2025). Biochemical Characterization of a Novel Mouse Model of Tauopathy. International Research Conference on Neurodegenerative Diseases 2025, Gainesville, FL. Poster.
-    - title: Regional
-      items:
-        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (Feb. 2026). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. North Central Florida Society for Neuroscience Conference, Gainesville, FL. Poster; awarded Top Graduate Student Poster.
-        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Oct. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. Southeastern Neurodegenerative Disease Conference (SENDCon), Atlanta, GA. Poster.
-        - <strong>Strickland, Z.</strong>, DeSilva Feelixge, H. S., & Strand, K. (Oct. 2021). Comparison of Multiple Sclerosis Models in <em>Danio rerio</em>. Midbrains-mGluRs Midwest/Great Lakes Undergraduate Symposium in Neuroscience 2021. Virtual poster.
-        - David, K., Eisenschenk, C., Hilfers, E., Kopka, P., Mach, R., Nguyen, A., Noah, K., <strong>Strickland, Z.</strong>, Tade, Y., DeSilva Feelixge, H. S., & Strand, K. (2020). Exploring Behavioral and Transcriptional Effects of Social vs. Isolated Rearing in the Zebrafish VPA Model of ASD. Midbrains Midwest Regional Neuroscience Conference 2020. Virtual presentation.
-        - <strong>Strickland, Z.</strong>, David, K. R., & Jacobson, I. E. (2020). Mayo Clinic Innovative Minds Partnering to Advance Curative Therapies (IMPACT). Mayo Clinic IMPACT 2020 Symposium, Eau Claire, WI. Poster.
-    - title: Local
-      items:
-        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (Feb. 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. UF College of Medicine Celebration of Research, Gainesville, FL. Poster.
-        - <strong>Strickland, Z.</strong>, & Lewis, J. (May 2023). Characterizing Endogenous Expression of Alzheimer's Disease-Related Proteins in the Axolotl. UF Center for Translational Research in Neurodegenerative Diseases Data Seminar, Gainesville, FL. Oral presentation.
-        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Feb. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. UF College of Medicine Celebration of Research, Gainesville, FL. Poster.
-        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Feb. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. North Central Florida Society for Neuroscience Annual Research Conference, Gainesville, FL. Poster.
-        - <strong>Strickland, Z.</strong>, & Lewis, J. (Oct. 2022). Characterizing Endogenous Expression of Alzheimer's Disease-Related Proteins in the Axolotl. Neuroscience First-Year Lab Rotation Series, Gainesville, FL. Oral presentation.
-        - <strong>Strickland, Z.</strong>, Meyerink, B. L., Brudvig, J. J., Weimer, J. M., & Pilaz, L. J. (Aug. 2021). WDR45 Function and Contribution to BPAN. Sanford Program for Undergraduate Research Symposium, Sioux Falls, SD. Poster.
-        - <strong>Strickland, Z.</strong> (June 2021). Exploring WDR45 Protein-Protein Interactions as a Window into BPAN Etiology. Summer Program for Undergraduate Research Student Project Proposal, Sanford Research, Sioux Falls, SD. Virtual presentation.
-        - <strong>Strickland, Z.</strong>, DeSilva Feelixge, H. S., & Strand, K. (Apr. 2021). Comparison of Multiple Sclerosis Models in <em>Danio rerio</em>. Concordia College Celebration of Student Scholarship, Moorhead, MN. Poster.
 
 - title: Honors and Awards
   type: time_table
@@ -245,6 +206,41 @@
     - title: Concordia Excellence Scholarship
       institution: Concordia College
       year: 2017 - 2021
+
+- title: Presentations
+  type: nested_list
+  contents:
+    - title: Invited Lectures
+      items:
+        - <strong>Strickland, Z.</strong> (2025). Veterinary Medicine Physiological Sciences Summer Lecture Series, University of Florida, Gainesville, FL. Invited lecture.
+        - <strong>Strickland, Z.</strong> (2025). Chemistry Department Front Row Science Lecture Series, Concordia College, Moorhead, MN. Invited lecture.
+        - <strong>Strickland, Z.</strong> (March 2023). My Journey into the Ph.D. Neuroscience Alumni Chats Seminar Series, Concordia College (virtual). Invited oral presentation.
+    - title: International
+      items:
+        - <strong>Strickland, Z.</strong>, Smith, E. D., Giasson, B., & Lewis, J. (July 2026). Towards Regenerative Models of Tauopathy&#58; Characterizing the Axolotl Tau Protein. Alzheimer's Association International Conference (AAIC) 2026, London, UK. Poster.
+        - <strong>Strickland, Z.</strong>, Guimaraes, T., Fitzgerald, L., Kelly, O., Ghanbarian, E., Bhalla, K., & Vacaresse, N. (Nov. 2025). Interplay Between Shingles Vaccine & Microglia in the Protection Against Dementia. BrightFocus Foundation Alzheimer's Fast Track 2025, San Diego, CA. Mock grant proposal presentation; 2nd place team.
+        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (July 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. Alzheimer's Association International Conference 2025, Toronto, Canada. Virtual poster.
+        - Hotop, A., Patel, S., Hamm, M., McNaught Jr., K., Gazarov, E., Shubin, J., <strong>Strickland, Z.</strong>, Howard, J., Fromholt, S., Xu, G., Borchelt, D., & Lewis, J. (July 2025). Biochemical Characterization of a Novel Mouse Model of Tauopathy. Alzheimer's Association International Conference 2025, Toronto, Canada. Virtual poster.
+        - Strath, L., Vivanco-Estela, A., Yang, J., Cheng, Z., <strong>Strickland, Z.</strong>, Caudle, R., Lewis, J., & Cruz-Almeida, Y. (July 2025). Mitochondrial and Autophagy-Related Proteins are Downregulated in the Brains of the rTg4510 Mouse Model of Tauopathy and Associated with Pain-like Behavior in a Sex-Dependent Manner. Alzheimer's Association International Conference 2025, Toronto, Canada. Poster.
+        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (July 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. International Research Conference on Neurodegenerative Diseases 2025, Gainesville, FL. Trainee short talk.
+        - Hotop, A., Patel, S., Hamm, M., McNaught Jr., K., Gazarov, E., Shubin, J., <strong>Strickland, Z.</strong>, Howard, J., Fromholt, S., Xu, G., Borchelt, D., & Lewis, J. (July 2025). Biochemical Characterization of a Novel Mouse Model of Tauopathy. International Research Conference on Neurodegenerative Diseases 2025, Gainesville, FL. Poster.
+    - title: Regional
+      items:
+        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (Feb. 2026). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. North Central Florida Society for Neuroscience Conference, Gainesville, FL. Poster; awarded Top Graduate Student Poster.
+        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Oct. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. Southeastern Neurodegenerative Disease Conference (SENDCon), Atlanta, GA. Poster.
+        - <strong>Strickland, Z.</strong>, DeSilva Feelixge, H. S., & Strand, K. (Oct. 2021). Comparison of Multiple Sclerosis Models in <em>Danio rerio</em>. Midbrains-mGluRs Midwest/Great Lakes Undergraduate Symposium in Neuroscience 2021. Virtual poster.
+        - David, K., Eisenschenk, C., Hilfers, E., Kopka, P., Mach, R., Nguyen, A., Noah, K., <strong>Strickland, Z.</strong>, Tade, Y., DeSilva Feelixge, H. S., & Strand, K. (2020). Exploring Behavioral and Transcriptional Effects of Social vs. Isolated Rearing in the Zebrafish VPA Model of ASD. Midbrains Midwest Regional Neuroscience Conference 2020. Virtual presentation.
+        - <strong>Strickland, Z.</strong>, David, K. R., & Jacobson, I. E. (2020). Mayo Clinic Innovative Minds Partnering to Advance Curative Therapies (IMPACT). Mayo Clinic IMPACT 2020 Symposium, Eau Claire, WI. Poster.
+    - title: Local
+      items:
+        - <strong>Strickland, Z.</strong>, Giasson, B., & Lewis, J. (Feb. 2025). Identification and Functional Characterization of the Axolotl (<em>Ambystoma mexicanum</em>) Tau Protein. UF College of Medicine Celebration of Research, Gainesville, FL. Poster.
+        - <strong>Strickland, Z.</strong>, & Lewis, J. (May 2023). Characterizing Endogenous Expression of Alzheimer's Disease-Related Proteins in the Axolotl. UF Center for Translational Research in Neurodegenerative Diseases Data Seminar, Gainesville, FL. Oral presentation.
+        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Feb. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. UF College of Medicine Celebration of Research, Gainesville, FL. Poster.
+        - <strong>Strickland, Z.</strong>, James, L. M., Lopez, N., Whited, J., Maden, M., & Lewis, J. (Feb. 2023). Identification and Analysis of Axolotl Homologs for Proteins Implicated in Human Neurodegenerative Proteinopathies. North Central Florida Society for Neuroscience Annual Research Conference, Gainesville, FL. Poster.
+        - <strong>Strickland, Z.</strong>, & Lewis, J. (Oct. 2022). Characterizing Endogenous Expression of Alzheimer's Disease-Related Proteins in the Axolotl. Neuroscience First-Year Lab Rotation Series, Gainesville, FL. Oral presentation.
+        - <strong>Strickland, Z.</strong>, Meyerink, B. L., Brudvig, J. J., Weimer, J. M., & Pilaz, L. J. (Aug. 2021). WDR45 Function and Contribution to BPAN. Sanford Program for Undergraduate Research Symposium, Sioux Falls, SD. Poster.
+        - <strong>Strickland, Z.</strong> (June 2021). Exploring WDR45 Protein-Protein Interactions as a Window into BPAN Etiology. Summer Program for Undergraduate Research Student Project Proposal, Sanford Research, Sioux Falls, SD. Virtual presentation.
+        - <strong>Strickland, Z.</strong>, DeSilva Feelixge, H. S., & Strand, K. (Apr. 2021). Comparison of Multiple Sclerosis Models in <em>Danio rerio</em>. Concordia College Celebration of Student Scholarship, Moorhead, MN. Poster.
 
 - title: Service and Leadership
   type: time_table
@@ -292,21 +288,6 @@
       year: 2020 - present
     - title: Beta Beta Beta Biological Honor Society
       year: 2020 - present
-
-- title: Skills and Techniques
-  type: list
-  contents:
-    - Immunohistochemistry & histology
-    - Confocal, brightfield, and fluorescence microscopy
-    - Western blotting
-    - PCR genotyping
-    - Molecular cloning & plasmid design
-    - Protein expression, purification, & characterization
-    - Cell culture (HEK293T cells) & aseptic technique
-    - Scientific publication & grant writing
-    - Statistical analysis in R & GraphPad Prism
-    - Scientific image analysis and preparation (Adobe Suite & ImageJ)
-    - Mouse colony maintenance, breeding, handling, & tissue collection
 
 - title: Additional Experience
   type: time_table
