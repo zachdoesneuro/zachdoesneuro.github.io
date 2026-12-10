@@ -59,3 +59,39 @@ footer a {
 .publications ol.bibliography li .abbr abbr a {
   color: inherit;
 }
+
+// Teaching philosophy on the teaching page (_pages/teaching.md): a click-to-read <details> panel
+// whose <summary> looks like the "Course Description" buttons.
+details.teaching-philosophy {
+  margin-bottom: 2rem;
+
+  > summary {
+    display: inline-block;
+    cursor: pointer;
+    list-style: none;
+    font-size: 0.875rem;
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 0.2rem;
+    padding: 0.25rem 1rem;
+    margin-bottom: 1rem;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: " \25BE"; // down-pointing triangle
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-theme-color);
+      border-color: var(--global-theme-color);
+    }
+  }
+
+  &[open] > summary::after {
+    content: " \25B4"; // up-pointing triangle
+  }
+}
